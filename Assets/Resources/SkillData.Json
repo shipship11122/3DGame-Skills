@@ -1,0 +1,34 @@
+{
+  "skills": [
+    {
+      "skillName": "火球术",
+      "skillType": "伤害型",
+      "skillID": 1,
+      "skillValue": 40,
+      "cooldown": 5,
+      "skillIcon": "Fireball",
+      "price": 1,
+      "range": 3.5
+    },
+    {
+      "skillName": "冰冻新星",
+      "skillType": "控制型",
+      "skillID": 2,
+      "skillValue": 25,
+      "cooldown": 8,
+      "skillIcon": "IceNova",
+      "price": 1,
+      "range": 4.0
+    },
+    {
+      "skillName": "治疗术",
+      "skillType": "功能型",
+      "skillID": 1,
+      "skillValue": 10,
+      "cooldown": 5,
+      "skillIcon": "Heal",
+      "price": 1,
+      "range": 0.0
+    }
+  ]
+}
